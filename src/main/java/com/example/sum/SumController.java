@@ -9,6 +9,7 @@ import org.springframework.web.bind.annotation.RestController;
 @RestController
 @RequestMapping("/api")
 public class SumController {
+
     SumService sumService;
 
     @Autowired
@@ -17,9 +18,8 @@ public class SumController {
     }
 
     @GetMapping("/sum")
-    public String sum(@RequestParam("a") int a,@RequestParam("b") int b) {
+    public String sum(@RequestParam("a") int a, @RequestParam("b") int b) {
         int result = sumService.sum(a, b);
-        return "The sum of"+a+"and"+b+" is "+result;
+        return "The sum of " + a + " and " + b + " is: " + result;
     }
-
 }
