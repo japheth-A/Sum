@@ -41,5 +41,6 @@ pipeline {
                 mail to: 'adidijapheth04@gmail.com',
                     subject: "Completed Pipeline: ${currentBuild.fullDisplayName}",
                     body: "Your build completed, please check: ${env.BUILD_URL}"
+                    }
             }
 }
